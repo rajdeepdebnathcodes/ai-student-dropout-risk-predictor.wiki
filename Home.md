@@ -1,6 +1,7 @@
 = AI STUDENT DROPOUT RISK PREDICTOR =
 
 == OVERVIEW ==
+
 The AI Student Dropout Risk Predictor is a machine learning-based web application designed to analyze student academic behavior and predict the likelihood of dropout. The system classifies students into three categories: Low Risk, Moderate Risk, and High Risk.
 
 Student dropout is a major challenge in educational institutions. This system uses Artificial Intelligence to identify at-risk students early, enabling timely intervention.
